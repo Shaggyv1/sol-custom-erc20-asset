@@ -1,0 +1,5 @@
+{
+  "name": "sol-custom-erc20-asset",
+  "version": "1.0.0",
+  "devDependencies": { "hardhat": "^2.19.0" }
+}
